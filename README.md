@@ -1,105 +1,71 @@
-# 🗺️ Navigation
-<p align="center">
-  <a href="#about-me">About Me</a> • 
-  <a href="#tech-stack">Tech Stack</a> • 
-  <a href="#github-stats">Stats</a> • 
-  <a href="#projects">Projects</a> •
-  <a href="#contact">Contact</a>
+# Hi there 👋 I'm Drisya Krishnan
+
+🎓 MSc Computer Science Graduate (2025)  
+💻 Aspiring Python & Django Developer  
+🚀 Building projects and improving my skills every day  
+🌱 Currently learning Full-Stack Web Development  
+
+---
+
+## 🛠 Tech Stack
+
+<p>
+  <img src="https://img.shields.io/badge/HTML-orange?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS-blue?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Django-darkgreen?style=for-the-badge&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-black?style=for-the-badge&logo=git&logoColor=orange"/>
+  <img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-blue?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 </p>
 
 ---
 
-# 🛸 Dynamic Header
+## 🌱 Currently Learning
+
+- Advanced Django
+- REST APIs
+- Deployment
+- GitHub Workflow
+- JavaScript Projects
+
+---
+
+## 🚀 Projects
+
+### 📌 Todo website
+Task management web application using Django.
+
+### 📌 Banking website
+A secure and user-friendly banking web application built with Django
+
+---
+
+## 📊 GitHub Stats
+
 <p align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight"/>
 </p>
 
 ---
 
-<a id="about-me"></a>
-# 👤 About Me
+## 📫 Connect With Me
 
-I am an aspiring Python and Django developer focused on building secure, efficient, and user-centric web applications. I love solving complex backend puzzles and designing clean architecture.
-
-* 🚀 Currently deep-diving into advanced Django patterns and database optimization.
-* 🛡️ Passionate about application security, user authentication, and data integrity.
-* 💬 Ask me about Python, web frameworks, and backend logic.
-
----
-
-<a id="tech-stack"></a>
-# 🛠️ Tech Stack
-
-<details open>
-<summary><b>💻 Languages</b></summary>
-<br/>
-<img src="https://shields.io" alt="Python" />
-<img src="https://shields.io" alt="JavaScript" />
-<img src="https://shields.io" alt="HTML5" />
-<img src="https://shields.io" alt="CSS3" />
-</details>
-
-<details open>
-<summary><b>⚙️ Frameworks & Libraries</b></summary>
-<br/>
-<img src="https://shields.io" alt="Django" />
-</details>
-
-<details open>
-<summary><b>🛠️ Tools & IDEs</b></summary>
-<br/>
-<img src="https://shields.io" alt="VS Code" />
-<img src="https://shields.io" alt="GitHub" />
-</details>
-
----
-
-<a id="github-stats"></a>
-# 📊 GitHub Analytics
-
-<table align="center" border="0" cellpadding="0" cellspacing="0">
-  <tr>
-    <td>
-      <img src="https://vercel.app" alt="GitHub Stats" height="180" />
-    </td>
-    <td>
-      <img src="https://vercel.app" alt="Top Languages" height="180" />
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <img src="https://herokuapp.com" alt="GitHub Streak" />
-</p>
-
----
-
-<a id="projects"></a>
-# 💻 Projects
-
-
-| Project Name | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **🏦 Banking Website** | A secure and user-friendly banking web application featuring account creation, fund transfers, and transaction logs. | Python, Django, HTML, CSS, JavaScript |
-| **📝 Todo App** | A clean, minimalist task management web application with full CRUD functionality and user authentication. | Python, Django, HTML, CSS |
-
----
-
-<a id="contact"></a>
-# 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/drisya-krishnan-u-92b18a341" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn" />
-  </a>
-  <a href="mailto:drisyakrishnan2020@gmail.com">
-    <img src="https://shields.io" alt="Email" />
+<p>
+  <a href="https://www.linkedin.com/in/drisya-krishnan-u-92b18a341">
+    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
   </a>
 </p>
 
+📧 Email: drisyakrishna2020@gmail.com
+
 ---
 
-<p align="center">
-  <img src="https://komarev.com" alt="Profile Views" />
-</p>
+## ⚡ Fun Fact
 
+I enjoy building projects, learning new technologies, and improving consistently 🚀
